@@ -1,22 +1,13 @@
 # Travel Survey Data and Tools
 
-# Survey webpages
-We have a dashboard of freeway-users details here: 
 
-Met Council
-
-
-R library for working  with survey that also includes the data 
 
 ## Survey webpages
-PSRC
-https://www.psrc.org/our-work/household-travel-survey-program
-https://household-travel-survey-psregcncl.hub.arcgis.com/
-MTC:https://mtc.ca.gov/tools-resources/survey-program
-Met Council: https://metrocouncil.org/Transportation/Performance/Travel-Behavior-Inventory/Household-Travel-Survey.aspx
-
-https://gisdata.mn.gov/dataset/us-mn-state-metc-society-tbi-home-interview2021
-https://gisdata.mn.gov/dataset/us-mn-state-metc-society-tbi-home-interview2019
+| Agency      | webpage landing                                                                                            | webpage data                                                                   |
+|-------------|------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| Met Council | https://metrocouncil.org/Transportation/Performance/Travel-Behavior-Inventory/Household-Travel-Survey.aspx | https://gisdata.mn.gov/dataset/us-mn-state-metc-society-tbi-home-interview2021 |
+| MTC         | https://mtc.ca.gov/tools-resources/survey-program                                                          |                                                                                |
+| PSRC        | https://www.psrc.org/our-work/household-travel-survey-program                                              | https://household-travel-survey-psregcncl.hub.arcgis.com/                      |
 
 Survey Program Recent and Future Plan Implementation
 PSRC
@@ -26,22 +17,7 @@ SFCTA
 MTC
 Met Council
 
-## Internal Data Format
-PSRC
-SQL Server
 
-SFCTA
-MTC - We’re old school, mostly just text-based.
-
-Met Council
-
-## Scripting Languages and Most Popular Tools
-PSRC
-Python, SQL,R,  ArcGIS product family, MS Access still
-
-SFCTA
-
-MTC: Python, R
 
 Met Council
 
