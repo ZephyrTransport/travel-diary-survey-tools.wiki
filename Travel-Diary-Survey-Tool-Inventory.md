@@ -2,18 +2,23 @@
 
 ## Public Data Location
 PSRC
+
 https://household-travel-survey-psregcncl.hub.arcgis.com/
 
 
 SFCTA
 
 MTC
+
 Our public webpage is here: https://mtc.ca.gov/tools-resources/survey-program but the data isn’t posted.
+
 We have a dashboard of freeway-users details here: [Bay Area Travel Study 2019 - Freeway Facility User Summary](https://public.tableau.com/app/profile/bayareametro/viz/BayAreaTravelStudy2019-FreewayFacilityUserSummary/IncomegroupswithCI?publish=yes) 
 
 Met Council
 https://gisdata.mn.gov/dataset/us-mn-state-metc-society-tbi-home-interview2021
+
 https://gisdata.mn.gov/dataset/us-mn-state-metc-society-tbi-home-interview2019
+
 R library for working  with survey that also includes the data https://github.com/Metropolitan-Council/metc.tbi.helper
 
 ## Agency Landing Page about Travel Survey
