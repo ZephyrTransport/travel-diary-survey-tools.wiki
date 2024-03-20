@@ -1,6 +1,6 @@
-Travel Survey Data and Tools
+# Travel Survey Data and Tools
 
-Public Data Location
+## Public Data Location
 PSRC
 https://household-travel-survey-psregcncl.hub.arcgis.com/
 
@@ -16,7 +16,7 @@ https://gisdata.mn.gov/dataset/us-mn-state-metc-society-tbi-home-interview2021
 https://gisdata.mn.gov/dataset/us-mn-state-metc-society-tbi-home-interview2019
 R library for working  with survey that also includes the data https://github.com/Metropolitan-Council/metc.tbi.helper
 
-Agency Landing Page about Travel Survey
+## Agency Landing Page about Travel Survey
 PSRC
 https://www.psrc.org/our-work/household-travel-survey-program
 MTC: Our public webpage is here: https://mtc.ca.gov/tools-resources/survey-program
@@ -29,7 +29,7 @@ SFCTA
 MTC
 Met Council
 
-Internal Data Format
+## Internal Data Format
 PSRC
 SQL Server
 
@@ -38,7 +38,7 @@ MTC - We’re old school, mostly just text-based.
 
 Met Council
 
-Scripting Languages and Most Popular Tools
+## Scripting Languages and Most Popular Tools
 PSRC
 Python, SQL,R,  ArcGIS product family, MS Access still
 
@@ -47,7 +47,7 @@ SFCTA
 MTC: Python, R
 
 Met Council
-Data Cleaning
+## Data Cleaning
 PSRC
 https://github.com/psrc/travel-survey-QC-Clean/blob/main/survey_data_cleaning/Rulesy.sql
 
@@ -57,7 +57,7 @@ SFCTA
 MTC
 
 Met Council
-Data Imputation
+## Data Imputation
 PSRC
 Joint Trip Imputation work (improvements to children’s travel) to be completed shortly
 
@@ -67,7 +67,7 @@ MTC
 -	Facility Matching with Smartphone telemetry
 
 Met Council
-Modeling Preparation
+## Modeling Preparation
 
 PSRC
 For DaySim and ActivitySim
@@ -80,7 +80,7 @@ https://github.com/sfcta/survey_scripts_tnc2019
 MTC
 
 Met Council
-Summarization and Visualization
+## Summarization and Visualization
 PSRC
 
 https://github.com/psrc/travel-studies - Where we store code across languages to summarize travel survey data
@@ -111,4 +111,4 @@ We have found the best way to get more users is to have intensive internal weekl
 Met Council
 
 
-Upcoming plans and priorities
+## Upcoming plans and priorities
