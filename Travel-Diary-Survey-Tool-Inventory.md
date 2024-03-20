@@ -49,6 +49,7 @@ https://github.com/sfcta/survey_scripts_tnc2019
 MTC
 
 Met Council
+
 ## Summarization and Visualization
 
 MTC
@@ -68,7 +69,6 @@ https://rsginc.github.io/travelSurveyTools/
 
 R Shiny app that we want to update shortly: https://psrcwa.shinyapps.io/travel-study-stories/
 
-Typically each survey year we create a series of presentations for our planning committees and data vignettes about planning topics
-Examples: https://www.psrc.org/media/7630 (home deliveries), https://www.psrc.org/media/7296 (transportation demand management)
+
 
 
