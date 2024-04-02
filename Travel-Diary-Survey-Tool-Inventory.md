@@ -71,5 +71,5 @@ R Shiny app that we want to update shortly: https://psrcwa.shinyapps.io/travel-s
 
 
 ## Other tools/libraries that may be useful:
-https://scikit-mobility.github.io/scikit-mobility/
-
+* https://scikit-mobility.github.io/scikit-mobility/
+* https://github.com/movingpandas/movingpandas
