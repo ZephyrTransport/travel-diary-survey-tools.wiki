@@ -21,7 +21,7 @@ PSRC
 https://github.com/psrc/travel-survey-QC-Clean/blob/main/survey_data_cleaning/Rulesy.sql
 
 
-SFCTA
+SFCTA https://github.com/sfcta/survey_scripts_tnc2019
 
 MTC
 
