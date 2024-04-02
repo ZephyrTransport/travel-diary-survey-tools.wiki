@@ -71,5 +71,6 @@ R Shiny app that we want to update shortly: https://psrcwa.shinyapps.io/travel-s
 
 
 ## Other tools/libraries that may be useful:
+* A useful list of packages: https://github.com/anitagraser/movement-analysis-tools
 * https://scikit-mobility.github.io/scikit-mobility/
 * https://github.com/movingpandas/movingpandas
