@@ -70,5 +70,6 @@ https://rsginc.github.io/travelSurveyTools/
 R Shiny app that we want to update shortly: https://psrcwa.shinyapps.io/travel-study-stories/
 
 
-
+## Other tools/libraries that may be useful:
+https://scikit-mobility.github.io/scikit-mobility/
 
