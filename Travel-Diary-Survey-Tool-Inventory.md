@@ -26,13 +26,13 @@ SFCTA https://github.com/sfcta/survey_scripts_tnc2019
 MTC
 
 Met Council
-## Data Imputation
+## Data Imputation and Weighting
 PSRC
 Joint Trip Imputation work (improvements to children’s travel) to be completed shortly
 
 SFCTA
 
-MTC
+MTC https://github.com/BayAreaMetro/tnc_california_studies
 -	Facility Matching with Smartphone telemetry
 
 Met Council
