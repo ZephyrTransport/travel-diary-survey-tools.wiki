@@ -4,10 +4,10 @@
 
 [[Agendas]]
 
-[[Research Questions]](https://github.com/ZephyrTransport/travel-diary-survey-tools/wiki/Research-Questions)
+[Research Questions](https://github.com/ZephyrTransport/travel-diary-survey-tools/wiki/Research-Questions)
 
-[[Projects]](https://github.com/ZephyrTransport/travel-diary-survey-tools/wiki/Projects)
+[Projects](https://github.com/ZephyrTransport/travel-diary-survey-tools/wiki/Projects)
 
-[[Tasks]](https://github.com/ZephyrTransport/travel-diary-survey-tools/wiki/Tasks)
+[Tasks](https://github.com/ZephyrTransport/travel-diary-survey-tools/wiki/Tasks)
 
 
