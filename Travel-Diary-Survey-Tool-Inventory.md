@@ -21,7 +21,7 @@ PSRC
 https://github.com/psrc/travel-survey-QC-Clean/blob/main/survey_data_cleaning/Rulesy.sql
 
 
-SFCTA https://github.com/sfcta/survey_scripts_tnc2019
+SFCTA https://github.com/sfcta/travel_diary_survey_scripts
 
 MTC
 
@@ -43,7 +43,7 @@ For DaySim and ActivitySim
 https://github.com/psrc/survey-conversion
 
 SFCTA
-https://github.com/sfcta/survey_scripts_tnc2019
+https://github.com/sfcta/travel_diary_survey_scripts
 
 
 MTC
