@@ -7,6 +7,9 @@
   - Recode raw survey field names and data values to match the travel model specifications
   - Drop out-of-region travel
   - Handling night spent at non-home locations
+* SFCTA scripts:
+  - [spatial join](https://github.com/sfcta/travel_diary_survey_scripts/blob/master/2022/01-taz_spatial_join.py)
+  - [survey recode](https://github.com/sfcta/travel_diary_survey_scripts/blob/master/2022/02-reformat/a-reformat.py)
 
 ### Imputation
 * Input: Dataset with no imputed variables
@@ -21,6 +24,7 @@
 * Output: Linked trip table with linked trip attributes
 * Transparency: algorithm used for trip linking documented and reproducible
  * MTC: RSG 2020 work:  https://github.com/BayAreaMetro/tnc_california_studies/tree/stable/8.2_transit_improvement 
+ * SFCTA: [trip linking](https://github.com/sfcta/travel_diary_survey_scripts/blob/master/2022/02-reformat/b-link_trips_week.py)
 
 ### Tour building
 * Input: Household tables, person tables, linked trip tables; rules for determining tour attributes from linked trip attributes
