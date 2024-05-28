@@ -22,6 +22,8 @@
 * MTC: RSG 2020 work: 
   * https://github.com/BayAreaMetro/tnc_california_studies/tree/stable/8.4_mode_imputation 
   * https://github.com/BayAreaMetro/tnc_california_studies/blob/stable/8.3_num_travelers/01_update_num_travelers.R 
+* PSRC: This script has some imputation:
+  * https://github.com/psrc/travel-survey-QC-Clean/tree/main/survey_data_cleaning
 
 ### Trip linking
 * Input: Unlinked trips, rules for determining linked trip attribute from unlinked trip attributes
