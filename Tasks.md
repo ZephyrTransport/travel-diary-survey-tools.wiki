@@ -14,7 +14,7 @@
 ### Imputation
 * Input: Dataset with no imputed variables
 * Output: New columns for imputed variables; imputation quality report for each variable imputed
-* Transparency: algorithm/model used for imputation documented and reproducible; imputed variables documented; imputation confidence variable?
+* Transparency: algorithm/model used for imputation documented and reproducible; imputed variables documented; imputation confidence variable?  (There appears to be a fair number of papers on how to evaluate imputation methods; we might settle on some. What does RSG use?)
 * MTC: RSG 2020 work: 
   * https://github.com/BayAreaMetro/tnc_california_studies/tree/stable/8.4_mode_imputation 
   * https://github.com/BayAreaMetro/tnc_california_studies/blob/stable/8.3_num_travelers/01_update_num_travelers.R 
