@@ -34,9 +34,9 @@
 * SFCTA: https://github.com/sfcta/travel_diary_survey_scripts/tree/master/2022/03-tour_extract
 
 ### Weighting
-* Input: Household tables, person tables, tour tables, linked trip tables; linked trips/tours have day of week associated with them
+* Input: Household tables, person tables, tour tables, linked trip tables; linked trips/tours have day of week associated with them; requirements for weighting properties
 * Output: Input tables with weighting columns, with:
   * Dummy rows for households/persons/tours/linked trips not surveyed
   * Weight columns
-  * Report on how weight columns match regional demographics/travel attributes
+  * Report on how weight columns matched the requirements
 * MTC: RSG 2020 work: https://github.com/BayAreaMetro/tnc_california_studies/tree/stable/8.1_PopSim_weighting 
