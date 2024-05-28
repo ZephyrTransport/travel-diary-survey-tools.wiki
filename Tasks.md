@@ -31,6 +31,7 @@
 * Output: Tour table with tour attributes
 * Transparency: algorithm used for tour building documented and reproducible
 * MTC: RSG 2020 work: ???
+* SFCTA: https://github.com/sfcta/travel_diary_survey_scripts/tree/master/2022/03-tour_extract
 
 ### Weighting
 * Input: Household tables, person tables, tour tables, linked trip tables; linked trips/tours have day of week associated with them
