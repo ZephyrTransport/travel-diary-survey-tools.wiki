@@ -1,9 +1,12 @@
 ## Travel model data prep
 ### Basic processing
-- Spatial join to model TAZ systems
-- Recode raw survey field names and data values to match the travel model specifications
-- Drop out-of-region travel
-- Handling night spent at non-home locations
+* Input: raw survey household, person, and trip files
+* Output: household, person, and trip files formatted to model data specifications and filtered/modified to match the model trip domain.
+* Subtasks:
+-- Spatial join to model TAZ systems
+-- Recode raw survey field names and data values to match the travel model specifications
+-- Drop out-of-region travel
+-- Handling night spent at non-home locations
 
 ### Imputation
 * Input: Dataset with no imputed variables
