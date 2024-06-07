@@ -1,6 +1,4 @@
-## Imputation Standards
-
-### Purpose / Need
+## Purpose / Need
 
 The purpose of imputation in the travel survey context is to maximize the volume of usable data, and the quality of that data.  In general reported data, or derived data that is summarized directly from reported data, is preferable to imputed data.  Imputation is used to:
 1. Fill in missing data.  Users may neglect certain survey answers, or select a "prefer not to answer" option. 
@@ -8,7 +6,7 @@ The purpose of imputation in the travel survey context is to maximize the volume
 
 Imputation as a task should be accounted for in scope and budget. 
 
-### Data items and use cases
+## Data items and use cases
 
 Imputation should focus on fields that are important to the client agency's needs.  Two common uses cases are:
 1. Travel demand model estimation and calibration
@@ -64,19 +62,19 @@ trip | o_lon | 1 | 1
 trip | d_lat | 1 | 1
 trip | d_lon | 1 | 1
 
-### Data structure
+## Data structure
 
 A field may have both a reported and an imputed value, and it is important to distinguish between the two.  To prevent overwriting of reported data and transparency of methods, imputed data fields should be labeled with the suffix `_imputed`.  For example, if the trip mode is imputed then the data file should contain a field called `mode` with the user-reported mode and `mode_imputed` with the imputed mode.  Optionally, a third field with suffix `_final` may be included to contain a preferred value between the reported and imputed values.
 
-### Documentation
+## Documentation
 
 The vendor and client should agree on documentation standards for imputation.  This should include documentation of the methods used, imputation results, and requirements, if any, for the provision of scripts, code, or programs used to carry out imputation.  
 
-#### Methods
+### Methods
 
 Methods may range from simple heuristic rules to complex probabilistic models.  The documentation should describe the methods used in enough detail that staff could reasonably replicate the imputation.
 
-#### Imputation Reports
+### Imputation Reports
 
 Imputation reports should document the outcomes of the imputation process for each imputed field.  These reports should include, at a minimum:
 
@@ -85,6 +83,6 @@ Imputation reports should document the outcomes of the imputation process for ea
 3. Reclassification matrix of reported to imputed values.
 4. Imputation confidence or probability, where appropriate
 
-#### Scripts
+### Scripts
 
 If scripts or code are required, then the vendor and client should agree on the preferred method of transmission (ex. Github) and the preferred programming language (ex. Python or R), and whether these will be available to other agencies, stakeholders, or the public.  
