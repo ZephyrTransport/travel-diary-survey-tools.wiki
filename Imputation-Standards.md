@@ -66,7 +66,7 @@ trip | d_lon | 1 | 1
 
 ### Data structure
 
-A field may have both a reported and an imputed value, and it is important to distinguish between the two.  To prevent overwriting of reported data and transparency of methods, imputed data fields should be labeled with the suffix `_imputed`.  For example, if the trip mode is imputed then the data file should contain a field called `mode` with the user-reported mode and `mode_imputed` with the imputed mode.  Optionally, a third field `_final` may be included to contain a preferred value between the reported and imputed values.
+A field may have both a reported and an imputed value, and it is important to distinguish between the two.  To prevent overwriting of reported data and transparency of methods, imputed data fields should be labeled with the suffix `_imputed`.  For example, if the trip mode is imputed then the data file should contain a field called `mode` with the user-reported mode and `mode_imputed` with the imputed mode.  Optionally, a third field with suffix `_final` may be included to contain a preferred value between the reported and imputed values.
 
 ### Documentation
 
