@@ -8,24 +8,6 @@ The purpose of imputation in the travel survey context is to maximize the volume
 
 ### Data items and use cases
 
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/drew/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/drew/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-</head>
-
-<body link="#467886" vlink="#96607D">
-
-
 table | derived field | field | model estimation | analysis / travel statistics
 -- | -- | -- | -- | --
 hh | num_vehicles | num_vehicles | 1 | 1
@@ -76,11 +58,6 @@ trip | o_lon | o_lon | 1 | 1
 trip | d_lat | d_lat | 1 | 1
 trip | d_lon | d_lon | 1 | 1
 
-
-
-</body>
-
-</html>
 
 ### Data structure
 
