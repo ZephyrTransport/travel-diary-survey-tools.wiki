@@ -6,15 +6,13 @@ The purpose of imputation in the travel survey context is to maximize the volume
 1. Fill in missing data.  Users may neglect certain survey answers, or select a "prefer not to answer" option. 
 2. Correct bad data.  Users may make mistakes, for example selecting 'work' as the destination purpose for a work-to-home trip.  
 
-Imputation should focus on fields that are important to the client agency's needs.  The vendor and client should identify these fields during survey design, and imputation as a task should be accounted for in scope and budget.  
-
 ### Data items and use cases
 
 Agencies use travel survey data for many purposes.  Two primary uses cases are:
 1. Travel demand model estimation and calibration
 2. Travel behavior analysis and statistics
 
-Each use case has different needs, and in particular the data needs for travel behavior analysis may vary widely depending on the specific application.  Table 1 identifies travel survey fields from the 2023 Bay Area Travel Survey used by SFCTA in model estimation and in common travel analysis and statistics, and whether it is imputable.  This is provided as an example, not a definitive list, as needs may vary by agency and survey.
+Each use case has different needs, and in particular the data needs for travel behavior analysis may vary widely depending on the specific application.  Table 1 identifies travel survey fields from the 2023 Bay Area Travel Survey used by SFCTA in model estimation and in common travel analysis and statistics, and whether it is imputable.  This is provided as an example, not a definitive list, as needs may vary by agency and survey.  Imputation should focus on fields that are important to the client agency's needs, and that are imputable.  For fields that cannot be reasonably imputed, all due care should be taken to make sure they are reported by the participant.  The vendor and client should identify these fields during survey design, and imputation as a task should be accounted for in scope and budget.  
 
 **Table 1: BATS 2023 Travel Survey Fields used by SFCTA by Use Case**
 
