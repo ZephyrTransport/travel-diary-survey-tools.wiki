@@ -8,6 +8,14 @@ The purpose of imputation in the travel survey context is to maximize the volume
 
 ### Data items and use cases
 
+Agencies use travel survey data for many purposes.  Two primary uses cases are:
+1. Travel demand model estimation and calibration
+2. Travel behavior analysis and statistics
+
+Each use case has different needs, and in particular the data needs for travel behavior analysis may vary widely depending on the specific application.  Imputation should focus on fields that are important to the client agency's needs.  The vendor and client should identify these fields during survey design, and imputation as a task should be accounted for in scope and budget.  Table 1 identifies travel survey fields from the 2023 Bay Area Travel Survey used by SFCTA in model estimation and in common travel analysis and statistics.  This is provided as an example, not a definitive list, as needs may vary by agency and survey.
+
+**Table 1: BATS 2023 Travel Survey Fields used by SFCTA by Use Case**
+
 table | derived field | field | model estimation | analysis / travel statistics
 -- | -- | -- | -- | --
 hh | num_vehicles | num_vehicles | 1 | 1
