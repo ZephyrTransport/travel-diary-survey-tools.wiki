@@ -73,6 +73,18 @@ A field may have both a reported and an imputed value, and it is important to di
 The vendor and client should agree on documentation standards for imputation.  This should include documentation of the methods used, imputation results, and requirements, if any, for the provision of scripts, code, or programs used to carry out imputation.  
 
 #### Methods
-Methods may range from simple heuristic rules to complex probabilistic models.  The documentation should describe
 
-#### Reports
+Methods may range from simple heuristic rules to complex probabilistic models.  The documentation should describe the methods used in enough detail that staff could reasonably replicate the imputation.
+
+#### Imputation Reports
+
+Imputation reports should document the outcomes of the imputation process for each imputed field.  These reports should include, at a minimum:
+
+1. Number and percent of values that were imputed.
+2. Number and percent of imputed values that differ from reported values.
+3. Reclassification matrix of reported to imputed values.
+4. Imputation confidence or probability, where appropriate
+
+#### Scripts
+
+If scripts or code are required, then the vendor and client should agree on the preferred method of transmission (ex. Github) and the preferred programming language (ex. Python or R), and whether these will be available to other agencies, stakeholders, or the public.  
