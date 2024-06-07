@@ -70,6 +70,9 @@ A field may have both a reported and an imputed value, and it is important to di
 
 ### Documentation
 
+The vendor and client should agree on documentation standards for imputation.  This should include documentation of the methods used, imputation results, and requirements, if any, for the provision of scripts, code, or programs used to carry out imputation.  
+
 #### Methods
+Methods may range from simple heuristic rules to complex probabilistic models.  The documentation should describe
 
 #### Reports
