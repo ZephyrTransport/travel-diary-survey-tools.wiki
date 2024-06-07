@@ -34,8 +34,8 @@ trip | arrive_time | 1 | 1
 **Table 2: Travel Survey Fields from the 2023 BATS used by SFCTA for which imputation may NOT be appropriate**
 
 table | field | model estimation | analysis / travel statistics
-hh | num_vehicles | 1 | 1
 -- | -- | -- | --
+hh | num_vehicles | 1 | 1
 hh | num_adults | 1 | 1
 hh | num_children | 1 | 1
 hh | num_people | 1 | 1
