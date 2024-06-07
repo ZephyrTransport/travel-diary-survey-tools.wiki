@@ -31,6 +31,37 @@ trip | mode_type | 1 | 1
 trip | depart_time | 1 | 1
 trip | arrive_time | 1 | 1
 
+**Table 2: Travel Survey Fields from the 2023 BATS used by SFCTA for which imputation may NOT be appropriate**
+
+table | field | model estimation | analysis / travel statistics
+hh | num_vehicles | 1 | 1
+-- | -- | -- | --
+hh | num_adults | 1 | 1
+hh | num_children | 1 | 1
+hh | num_people | 1 | 1
+hh | num_workers | 1 | 1
+hh | home_lat | 1 | 1
+hh | home_lon | 1 | 1
+person | employment | 1 | 1
+person | student | 1 | 1
+person | telework_freq | 1 | 1
+person | work_lat | 1 | 1
+person | work_lon | 1 | 1
+person | school_lat | 1 | 1
+person | school_lon | 1 | 1
+person | has_proxy | 1 |  
+person | work_park | 1 | 1
+day | telecommute_time | 1 | 1
+trip | o_lat | 1 | 1
+trip | o_lon | 1 | 1
+trip | d_lat | 1 | 1
+trip | d_lon | 1 | 1
+
+
+
+</body>
+
+</html>
 
 
 ### Data structure
