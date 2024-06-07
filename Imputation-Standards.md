@@ -36,8 +36,7 @@ trip | mode_type | 1 | 1
 trip | depart_time | 1 | 1
 trip | arrive_time | 1 | 1
 
-
-For fields that cannot be reasonably imputed, all due care should be taken to make sure they are reported by the participant.  
+Table 2 identifies the fields from the BATS 2023 survey for which imputation may not be appropriate.  For fields that cannot be reasonably imputed, all due care should be taken to make sure they are reported by the participant.  
 
 **Table 2: Travel Survey Fields from the 2023 BATS used by SFCTA for which imputation may NOT be appropriate**
 
@@ -64,13 +63,6 @@ trip | o_lat | 1 | 1
 trip | o_lon | 1 | 1
 trip | d_lat | 1 | 1
 trip | d_lon | 1 | 1
-
-
-
-</body>
-
-</html>
-
 
 ### Data structure
 
