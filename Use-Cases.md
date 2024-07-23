@@ -1,4 +1,4 @@
-## Travel model data prep
+## Travel model estimation/calibration
 ### Basic processing
 * Input: raw survey household, person, and trip files
 * Output: household, person, and trip files formatted to model data specifications and filtered/modified to match the model trip domain.
