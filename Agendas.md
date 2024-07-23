@@ -1,4 +1,7 @@
 ## 07-09-2024
+ - Data quality issues / data cleaning
+
+## 07-09-2024
  - updates on setting up mailing list / drive
  - imputation standards discussion
  - NYC DOT upcoming RFP
