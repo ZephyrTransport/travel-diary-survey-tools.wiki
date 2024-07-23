@@ -1,4 +1,8 @@
-## 07-09-2024
+## 08-06-2024 DRAFT
+ - Imputation standards
+ - Best practices
+
+## 07-23-2024
  - Data quality issues / data cleaning
 
 ## 07-09-2024
