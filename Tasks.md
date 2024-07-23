@@ -46,3 +46,9 @@
   * Weight columns
   * Report on how weight columns matched the requirements
 * MTC: RSG 2020 work: https://github.com/BayAreaMetro/tnc_california_studies/tree/stable/8.1_PopSim_weighting 
+
+## Regional travel/traveler profile
+
+## Facility-specific travel/traveler profile
+
+## Local/subregional travel/traveler profile
