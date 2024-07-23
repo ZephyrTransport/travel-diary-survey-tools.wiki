@@ -1,4 +1,4 @@
-# 07-23-2024
+## 07-23-2024
 - Data quality issues observed in NYCDOT 2022 data
   - Trip start timestamp copied from previous trip end.  Timestamps are also duplicated in the location records
   - Unlinked trips have all attributes copied except for purpose set to change-mode
@@ -24,7 +24,9 @@
 
 To do:
  - Circulate Prospector survey visualizer resources.
-# 07-09-2024
+
+## 07-09-2024
+
 - updates on setting up mailing list / drive
   - Joe set up mailing list (traveldiarysurvey@zephyrtransport.org) and [shared drive](https://drive.google.com/drive/u/0/folders/1rVsEmxxD1bkDhDdVGROR53Izt5kuRYcd) through Zephyr
 - imputation standards discussion
@@ -40,7 +42,8 @@ To do:
  - Please leave any additional comments/suggestions on the [imputation document](https://docs.google.com/document/d/1dqwl9Y2TuVAYjrw1Wc66DkVJHYyM_zlnzMntdnbpbqU/edit?usp=sharing).  DC will review and revise for next meeting
  - For discussion next meeting: data cleaning
 
-# 06-25-2024
+## 06-25-2024
+
  - mailing list - joe will set up google drive ml through zephyr
  - share drive - joe will set up google drive with public / private subdirectories
  - imputation - will re-agendize next meeting.  
@@ -76,7 +79,8 @@ To do:
      - There are challenges with this, needs to be done carefully if at all
      - Consultants talked about convenience/panel sampling during RFP process.  Not a lot of info on best practices
 
-# 06-11-2024
+## 06-11-2024
+
 - Welcome to new NYDOT participants.  Discussed their agency role and use of survey data to track trends in travel behavior
 - Conducted surveys in 2019 and 2022 each of ~3,000 households
 - Encountered data quality issues similar to other agencies
@@ -93,17 +97,18 @@ Next meeting's agenda:
  - Mailing list
  - Document sharing
  - Imputation standards
-# 05-28-2024
-## New stuff
+
+## 05-28-2024
+### New stuff
  - PSRC is working on tools for on-the-fly data review and manual recoding
  - MTC is working on tools for map matching
 
-## Basic processing
+### Basic processing
  - It's important to do weighting at the end, because if weighting is done first then data gets dropped in subsequent processing, now the weights don't match their target totals any more
  - We have certain requirements in the modeling context that may be relaxed when we develop survey-based data products for other uses.  For example, concurrent days for household activity scheduling, complete tours, days starting and ending at home, dropping out-of-region travel.  
  - Multi-day data informs how processing is done because, in part, it provides more information about overnight, non-home activities
 
-## Imputation
+### Imputation
  - Largely done by vendor.  Would benefit from increased transparency
  - Imputation of demographics, modes, purposes is common, may be done for almost any part of survey data.  
  - PSRC does some of their own imputation.  MTC also did some work on imputation with the CHTS 2012 and may still have useful processes (in SAS).
@@ -116,16 +121,17 @@ Next meeting's agenda:
  - We often need to re-join processed data back to original survey data for some analysis.  How should this be handled?  How should this be documented?
 
  
-## Trip Linking
+### Trip Linking
  - The purpose it to get complete end-to-end trips with access and egress handled consistently from raw survey data which may be linked, unlinked, or a mix of both.  
  - In rMove data, the initial data appears to be unlinked but not clear whether this is uniform, or consistent with past data.
  - Most commonly this is done for transit to uniformly hand access, egress, and transfer
  - But drive trips may have access/egress through a parking lot separate from the ultimate origin/destination.  Bikes (especially bikeshare) can also have access/egress components.  How is this handled in model-oriented survey data?  What about other analyses?
 
-## To do:
+### To do:
  - DC to write up document describing for survey vendor requirements for survey imputation including: identifying what is imputed and what methods are used, structuring data to clearly identify what is imputed, scripts used, and documentation of outcomes (including quality assessment if appropriate)
 
-# 04-16-2024
+## 04-16-2024
+
 * In attendance MTC, Met Council, SFCTA, PSRC: Shimon, Flavia, Lisa, Jonathan, Joe, Drew, Chun Ho, Suzanne, Brian, Brice
 
 * Shimon described updates to Wiki that are intended: TNC imputation and weighting scripts repo along with accompanying memos
@@ -146,7 +152,7 @@ Next meeting's agenda:
     
 * Suzanne and Brian discussed their presentation on work-at-home data. Concerns about having comparable numerators and denominators. Are data comparable? A lot of background discussion was required. Metadata for each chart will be useful. ACS data is hard to weave into these questions, in terms of assuring comparability. 
 
-# 03-20-2024
+## 03-20-2024
 
 In attendance MTC, Met Council, SFCTA, PSRC
 Shimon, Flavia, Lisa, Jonathan, Drew, Chun Ho, Suzanne, Brian, Brice
