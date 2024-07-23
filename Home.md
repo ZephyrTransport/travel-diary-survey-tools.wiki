@@ -1,4 +1,4 @@
-[Meeting Notes](https://github.com/ZephyrTransport/travel-diary-survey-tools/wiki/Meeting-Notes)
+[[2. Meeting Notes]]
 
 [[Agendas]]
 
