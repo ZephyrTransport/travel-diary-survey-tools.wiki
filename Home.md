@@ -1,16 +1,11 @@
 [[1. Agendas]]
+
 [[2. Meeting Notes]]
 
+[[3. Use Cases]]
 
+[[4. Survey Deployments]]
 
-[[Travel Diary Survey Tool Inventory]]
+[[5. Projects]]
 
-[Data Collection Info](https://github.com/ZephyrTransport/travel-diary-survey-tools/wiki/Data-Collection-Info)
-
-[Research Questions](https://github.com/ZephyrTransport/travel-diary-survey-tools/wiki/Research-Questions)
-
-[Projects](https://github.com/ZephyrTransport/travel-diary-survey-tools/wiki/Projects)
-
-[Tasks](https://github.com/ZephyrTransport/travel-diary-survey-tools/wiki/Tasks)
-
-
+[[6. Research Questions]]
