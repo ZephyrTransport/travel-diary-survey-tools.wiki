@@ -25,8 +25,9 @@ The vendor and client should identify required fields during survey design. They
 > **Table 1: Travel Survey Fields from the 2023 BATS used by SFCTA for which imputation may be appropriate**
 >
 > table | field | used in model estimation | used in analysis / travel statistics | purpose | justification
--- | -- | -- | -- | -- | --
-hh | income_aggregate | 1 | 1 | fill in missing data | imputed in past survey
+> -- | -- | -- | -- | -- | --
+> hh | income_aggregate | 1 | 1 | fill in missing data | imputed in past survey
+
 hh | income_detailed | 1 | 1 | fill in missing data | imputed in past survey
 person | gender | 1 | 1 | fill in missing data | imputed in past survey
 person | age | 1 | 1 | fill in missing data | simple categorical with likely strong relationships with other person-level variables
