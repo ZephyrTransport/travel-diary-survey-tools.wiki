@@ -1,4 +1,4 @@
-# Travel Survey Standardization: Workshop (Nuanced Summary)
+# Travel Survey Standardization: Workshop 
 
 **When/Where:** Tue, September 16, 2025 · 3:30–5:00 PM · Ski-U-Mah  
 **Format:** 3 short talks → small-group discussions → report-backs  
