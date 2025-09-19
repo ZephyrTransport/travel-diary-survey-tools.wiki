@@ -71,7 +71,7 @@
 | Less duplication; reusability across agencies | Up-front investment; ongoing governance overhead |
 | Combine & compare across time/space (meta-analysis) | Differences in priorities may block consensus |
 | Faster path from raw survey → model-ready | Possible **loss of creativity** if over-standardized |
-| Open science & replicability; easier vendor onboarding | Risk of “lowest common denominator” designs |
+| Open science & replicability; easier vendor onboarding |  |
 
 ---
 
