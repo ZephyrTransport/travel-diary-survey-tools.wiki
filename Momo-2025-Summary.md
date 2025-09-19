@@ -34,7 +34,7 @@
 
 ### Specific Topics Raised
 - **Weighting**  
-  - “Weighting is going public” → appetite to open methods and code.  
+  - “Weighting going public” → appetite to open methods and code.  
   - Pain point: *“Weighting takes too long for decision makers.”*  
   - Tension: uniform weighting framework vs. local policy constraints.
 
@@ -86,7 +86,7 @@
 
 ---
 
-## Proposed Path (Phased & Iterative)
+## Proposed Path 1. (Phased & Iterative) This is proposed by ChatGPT 5.0
 1. **Define the Core (MVP)**  
    - Publish **v0.1 “pivot” schema** + **reference validators** (CLI + CI snippets).  
    - Ship **starter packages**: data dictionary template, code lists (modes/activities/roles), conformance tests.  
@@ -136,7 +136,6 @@
 ## Notes Snapshot (verbatim-ish highlights preserved)
 - Standardization **vs** harmonization; **“standardize the core.”**  
 - **Start on schema?** Low cost/high value *to some*; **highest cost** *to others*.  
-- **Weighting is going public**; decision-makers need faster turnaround.  
 - **Pooled funding**; potential hosts: **AMPO, AASHTO, Zephyr**.  
 - **Customizable tools** preferred; standard interfaces + test suites.  
 - **Large time sinks:** data cleaning, analysis, PM, wrangling, instrument maintenance.  
