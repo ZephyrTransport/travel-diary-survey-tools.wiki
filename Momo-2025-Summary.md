@@ -36,7 +36,7 @@
 - **Weighting**  
   - “Weighting going public” → appetite to open methods and code.  
   - Pain point: *“Weighting takes too long for decision makers.”*  
-  - Tension: uniform weighting framework vs. local policy constraints.
+ 
 
 - **Trip linking / mode classification / imputation**  
   - Seen as **high benefit** to standardize shared logic + test datasets.  
