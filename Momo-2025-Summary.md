@@ -3,7 +3,7 @@
 **When/Where:** Tue, September 16, 2025 · 3:30–5:00 PM · Ski-U-Mah  
 **Format:** 3 short talks → small-group discussions → report-backs  
 **Moderator:** Brian Lee · **Facilitator:** Suzanne Childress  
-> “Survey says: MN is the leading producer of Wild Rice!” (ice-breaker)
+
 
 ---
 
