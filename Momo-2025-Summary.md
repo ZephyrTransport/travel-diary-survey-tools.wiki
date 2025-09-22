@@ -70,7 +70,7 @@
 |---|---|
 | Less duplication; reusability across agencies | Up-front investment; ongoing governance overhead |
 | Combine & compare across time/space (meta-analysis) | Differences in priorities may block consensus |
-| Faster path from raw survey → model-ready | Possible **loss of creativity** if over-standardized |
+| Faster path from raw survey → model-ready |
 | Open science & replicability; easier vendor onboarding |  |
 
 ---
@@ -81,55 +81,8 @@
 - **Governance needs:**  
   - Representative steering committee (state/regional/local agencies, researchers, vendors).  
   - **Clear change procedures** (e.g., versioned schema; proposal → review → vote → release).  
-  - **Equality of voice vs. equality of dollars**—unresolved.  
+
 - **Annual workshop** favored (rhythm for releases, training, and cross-pollination).
-
----
-
-## Proposed Path 1. (Phased & Iterative) This is proposed by ChatGPT 5.0
-1. **Define the Core (MVP)**  
-   - Publish **v0.1 “pivot” schema** + **reference validators** (CLI + CI snippets).  
-   - Ship **starter packages**: data dictionary template, code lists (modes/activities/roles), conformance tests.  
-2. **Open Methods & Kits**  
-   - Reference implementations for **weighting, trip linking, imputation, mode classification**.  
-   - Include **sample datasets + unit tests** to benchmark methods.  
-3. **Survey→Model Pipeline**  
-   - Document a **reference transformation layer** for **model-prep** (feature recipes, derived vars).  
-   - Provide **summarization dashboards** for QC & reporting.  
-4. **Govern / Iterate**  
-   - Versioned releases (e.g., **0.1/0.2/1.0**), public changelog, deprecation policy.  
-   - **Vendor & consultant onboarding** guide; procurement-ready language.  
-5. **Scale & Sustain**  
-   - Pooled funding + hosted artifacts (schema registry, test corpora).  
-   - Annual workshop; publish case studies and interoperability results.
-
----
-
-## Early Success Metrics (to keep the effort grounded)
-- ≥3 agencies publish data **conforming to v0.1** within 6–12 months.  
-- **Time-to-model-ready** reduced by ≥25% on a pilot.  
-- **Inter-regional comparison** completed using two distinct surveys with minimal ad-hoc mapping.  
-- ≥1 vendor releases a **conformant export** or **validation plug-in**.
-
----
-
-## Open Questions (capturing the conflicts)
-- **Schema effort**: “low cost, high value” vs. “highest cost” — how do we right-size v0.1?  
-- **Harmonize vs. standardize** boundaries: what *must* be uniform vs. where do we allow local flexibility?  
-- **Governance representation**: equal seats, weighted by contribution, or hybrid?  
-- **Change process for instruments**: who approves question set updates, and how are legacy datasets handled?  
-- **ActivitySim tie-in**: separate survey WG under a shared umbrella, or fully independent governance?  
-- **Legal/IP**: licensing for schemas, code, and vendor contributions.
-
----
-
-## Concrete Next Steps (proposed)
-- [ ] Stand up a **draft schema repo** (with issues template and CONTRIBUTING.md).  
-- [ ] Form a **provisional steering group** (AMPO/AASHTO/Zephyr + agencies + vendors).  
-- [ ] Publish **v0.1 scope** (entities, code lists, minimal required fields) + **validation rules**.  
-- [ ] Release **reference implementations** for ≥2 methods (e.g., weighting + trip linking) with tests.  
-- [ ] Plan an **Annual Standards Workshop** (agenda: release review, training, roadmap).  
-- [ ] Draft **pooled funding MOU** and fiscal host decision memo.
 
 ---
 
